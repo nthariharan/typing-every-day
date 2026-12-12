@@ -23,7 +23,7 @@ If you want to run any of these snippets on your machine:
 
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com](https://github.com/nthariharan/typing-every-day.git)
+   git clone https://github.com/nthariharan/typing-every-day.git
    cd typing-every-day
    ```
 
